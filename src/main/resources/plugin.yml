@@ -1,0 +1,8 @@
+name: pointsmp
+version: '${version}'
+
+main: crimson.com.pointsmp.Pointsmp
+api-version: '1.21.11'
+load: POSTWORLD
+
+authors: [ Blo0d09 ]
